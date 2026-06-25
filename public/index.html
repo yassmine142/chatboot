@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intelligent Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>💬 Intelligent Chatbot</h1>
+      <div class="header-controls">
+        <select id="languageSelect" class="language-select">
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="ar">العربية</option>
+        </select>
+        <button id="themeToggle" class="theme-toggle" title="Toggle dark/light theme">🌙</button>
+        <button id="clearHistory" class="clear-btn" title="Clear conversation">🗑️</button>
+      </div>
+    </header>
+
+    <main class="chat-container">
+      <div id="messagesContainer" class="messages-container">
+        <div class="welcome-message">
+          <h2>Welcome to Chatbot! 👋</h2>
+          <p>Start a conversation by typing your message below.</p>
+        </div>
+      </div>
+
+      <footer class="input-footer">
+        <div class="input-group">
+          <input 
+            type="text" 
+            id="messageInput" 
+            class="message-input" 
+            placeholder="Type your message..."
+            autocomplete="off"
+          >
+          <button id="sendBtn" class="send-btn">Send</button>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
